@@ -1,0 +1,12 @@
+# environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# private or large files: do not upload
+chats.json
+emotion-emotion_69k.csv
+outputs/checkpoints/
+outputs/lora/
+outputs/lora_v2/
